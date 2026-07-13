@@ -1,0 +1,16 @@
+.layout { display: flex; min-height: 100vh; }
+
+.layout-main {
+  flex: 1;
+  margin-left: var(--sidebar-w);
+  padding-top: var(--navbar-h);
+  min-height: 100vh;
+  background: var(--bg-base);
+  transition: margin-left 0.3s ease;
+}
+
+.layout-content { min-height: calc(100vh - var(--navbar-h)); }
+
+@media (max-width: 768px) {
+  .layout-main { margin-left: 0; }
+}

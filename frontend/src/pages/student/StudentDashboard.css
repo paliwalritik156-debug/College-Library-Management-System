@@ -1,0 +1,92 @@
+.student-welcome {
+  background: var(--bg-card);
+  border: 1px solid rgba(99,102,241,0.2);
+  border-radius: var(--r-xl);
+  padding: 28px 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 28px;
+  position: relative;
+  overflow: hidden;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.welcome-bg-glow {
+  position: absolute;
+  top: -60px; right: -60px;
+  width: 300px; height: 300px;
+  background: radial-gradient(circle, rgba(99,102,241,0.15), transparent);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.welcome-left { display: flex; align-items: center; gap: 16px; }
+
+.welcome-avatar {
+  width: 56px; height: 56px;
+  border-radius: 50%;
+  background: var(--student-grad);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  font-weight: 900;
+  color: #fff;
+  box-shadow: 0 0 20px rgba(99,102,241,0.4);
+  flex-shrink: 0;
+}
+
+.welcome-name { font-size: 20px; font-weight: 800; color: var(--text-primary); margin-bottom: 4px; }
+.welcome-meta { font-size: 13px; color: var(--text-secondary); }
+
+.sd-section { margin-bottom: 28px; }
+
+.sd-section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 14px;
+}
+
+.sd-section-title {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.sd-quick-actions {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin-top: 28px;
+}
+
+.quick-action-btn {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  padding: 20px 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: var(--t-slow);
+}
+
+.quick-action-btn:hover {
+  background: var(--bg-card-hover);
+  border-color: rgba(99,102,241,0.3);
+  color: var(--text-primary);
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+
+@media (max-width: 768px) {
+  .sd-quick-actions { grid-template-columns: repeat(2, 1fr); }
+}

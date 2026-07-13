@@ -1,0 +1,39 @@
+.s-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  padding: 18px 20px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  cursor: pointer;
+  transition: var(--t);
+}
+
+.s-card:hover {
+  border-color: var(--border-hover);
+  background: var(--bg-card-hover);
+  transform: translateX(4px);
+}
+
+.s-avatar {
+  width: 52px; height: 52px;
+  border-radius: 50%;
+  background: var(--student-grad);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  font-weight: 800;
+  color: #fff;
+  flex-shrink: 0;
+  box-shadow: 0 0 16px rgba(99,102,241,0.3);
+}
+
+.s-info { flex: 1; min-width: 0; }
+.s-name { font-size: 15px; font-weight: 700; color: var(--text-primary); }
+.s-roll { font-size: 12px; color: var(--student-primary); font-weight: 600; margin-top: 2px; }
+.s-meta { display: flex; gap: 12px; font-size: 12px; color: var(--text-secondary); margin-top: 6px; flex-wrap: wrap; }
+.s-email { font-size: 12px; color: var(--text-muted); margin-top: 4px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+.s-actions { display: flex; flex-direction: column; gap: 6px; flex-shrink: 0; }
